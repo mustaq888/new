@@ -1,9 +1,12 @@
-# Developer Portfolio
+# Developer Portfolio — Static Version
 
-HTML, CSS and JavaScript portfolio project.
+A personal portfolio website organized around skills, projects, certificates and résumé resources. Built with HTML, CSS, JavaScript and Tailwind CSS via CDN. This is an earlier portfolio version; the Next.js version is in [portflio](https://github.com/mustaq888/portflio).
 
-[Developer portfolio](https://github.com/mustaq888) · [Source repository](https://github.com/mustaq888/new)
+## Run locally
+```sh
+python3 -m http.server 8000
+```
+Visit http://localhost:8000. External fonts, Tailwind and embedded widgets may require network access.
 
-## Project documentation
-
-My personal portfolio website, showcasing my skills, projects, and achievements as an AI/ML Developer and Trainer. Built with HTML, CSS, and JavaScript.
+## Demo
+[Vercel demo](https://mustaq-dev.vercel.app)
