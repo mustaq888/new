@@ -1,12 +1,11 @@
-# Developer Portfolio — Static Version
+# Developer Portfolio — One-page version
 
-A personal portfolio website organized around skills, projects, certificates and résumé resources. Built with HTML, CSS, JavaScript and Tailwind CSS via CDN. This is an earlier portfolio version; the Next.js version is in [portflio](https://github.com/mustaq888/portflio).
+Responsive static portfolio for Shaik Musthaq Ahammed, B.Tech CSE graduate (2026). Includes profile photo, experience, education, skills, a searchable directory of actual repositories, certifications and contact links. No external form service or database required.
 
-## Run locally
-```sh
-python3 -m http.server 8000
-```
-Visit http://localhost:8000. External fonts, Tailwind and embedded widgets may require network access.
+Run `python3 -m http.server 8000` from the root and visit http://localhost:8000.
 
-## Demo
-[Vercel demo](https://mustaq-dev.vercel.app)
+- [Live one-page portfolio](https://mustaq-dev.vercel.app/)
+- [Main Next.js portfolio](https://musthaq-portflio.vercel.app/)
+- [GitHub profile](https://github.com/mustaq888)
+
+All projects are educational demos, and database-dependent restrictions are noted. Existing source assets remain in the repository.
